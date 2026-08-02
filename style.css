@@ -197,7 +197,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 .wordmark-p {
-  height: clamp(64px, 13vw, 108px);
+  height: clamp(68px, 13vw, 112px);
   width: auto;
   filter: drop-shadow(0 6px 30px rgba(155, 92, 255, 0.35));
 }
