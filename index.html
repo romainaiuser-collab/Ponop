@@ -36,18 +36,42 @@
 
   <link rel="stylesheet" href="/style.css" />
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Ponop",
-    "url": "https://ponop.io/",
-    "logo": "https://ponop.io/images/icon-512.png",
-    "description": "Ponop helps professionals discover software worth using.",
-    "email": "hello@ponop.io",
-    "sameAs": ["https://www.linkedin.com/company/ponop/"]
-  }
-  </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+
+    {
+      "@type": "Organization",
+      "@id": "https://ponop.io/#organization",
+      "name": "Ponop",
+      "url": "https://ponop.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ponop.io/images/icon-512.png"
+      },
+      "description": "Ponop helps professionals discover software, AI tools and exclusive deals worth their time.",
+      "email": "hello@ponop.io",
+      "sameAs": [
+        "https://www.linkedin.com/company/ponop/"
+      ]
+    },
+
+    {
+      "@type": "WebSite",
+      "@id": "https://ponop.io/#website",
+      "url": "https://ponop.io/",
+      "name": "Ponop",
+      "description": "Discover software, AI tools and exclusive deals that are actually worth your time.",
+      "publisher": {
+        "@id": "https://ponop.io/#organization"
+      },
+      "inLanguage": "en"
+    }
+
+  ]
+}
+</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
