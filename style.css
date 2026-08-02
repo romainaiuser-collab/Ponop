@@ -483,7 +483,21 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 @media (max-width: 480px) {
-  .wordmark { flex-wrap: wrap; }
+
+  .wordmark {
+    flex-wrap: wrap;
+  }
+
+  .hero-inner{
+    max-width: 360px;
+  }
+
+  .headline{
+    max-width: 280px;
+    margin-left:auto;
+    margin-right:auto;
+  }
+
 }
 
 
