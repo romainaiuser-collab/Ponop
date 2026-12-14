@@ -6,3 +6,23 @@
 .hero-brand{display:flex;align-items:center;justify-content:center;gap:11px;margin:0 auto 13px;color:#fff;font-size:27px;font-weight:700;letter-spacing:-.8px}
 .hero-brand-mark{display:block;width:34px;height:34px;flex:0 0 auto;filter:drop-shadow(0 0 9px rgba(155,92,255,.4))}
 @media(max-width:760px){.brand{font-size:20px}.brand-mark{width:27px;height:27px}.hero-brand{font-size:24px}.hero-brand-mark{width:30px;height:30px}}
+
+
+/* Header navigation: centered across the viewport with clearer, larger labels. */
+.topbar{position:sticky}
+.topbar nav{
+  position:absolute;
+  left:50%;
+  transform:translateX(-50%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:40px;
+  color:#d4d0e2;
+  font-size:14px;
+  font-weight:600;
+  white-space:nowrap;
+}
+@media(max-width:900px) and (min-width:761px){
+  .topbar nav{gap:24px;font-size:13px}
+}
