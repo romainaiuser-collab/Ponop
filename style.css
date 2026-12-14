@@ -26,3 +26,7 @@
 @media(max-width:900px) and (min-width:761px){
   .topbar nav{gap:24px;font-size:13px}
 }
+
+/* Explicitly keep the header free of decorative/generated chevrons. */
+.topbar::before,.topbar::after,.topbar .brand::before,.topbar .brand::after,.topbar nav::before,.topbar nav::after{content:none!important;display:none!important}
+.topbar nav a{display:inline-block;font-size:14px;line-height:1.4}
