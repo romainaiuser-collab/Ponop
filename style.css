@@ -162,3 +162,31 @@
 @media (prefers-reduced-motion:reduce){
   .contact{transition:none}
 }
+
+
+/* Consistent premium hover for both main-page calls to action. */
+.hero-cta{
+  border:1px solid transparent;
+  transition:background .25s ease,color .25s ease,border-color .25s ease,
+             box-shadow .25s ease,transform .25s cubic-bezier(.2,.75,.25,1);
+  transform:translateY(0) scale(1);
+}
+@media (hover:hover) and (pointer:fine){
+  .hero-cta:hover{
+    color:#fff;
+    border-color:rgba(211,154,255,.95);
+    background:linear-gradient(110deg,#b45cff,#713cff);
+    box-shadow:0 0 0 1px rgba(177,106,255,.18),
+               0 0 24px rgba(142,76,255,.42),
+               0 10px 30px rgba(99,49,237,.32);
+    transform:translateY(-2px) scale(1.025);
+  }
+}
+.hero-cta:focus-visible{
+  outline:2px solid #b66aff;
+  outline-offset:4px;
+  box-shadow:0 0 20px rgba(182,106,255,.4);
+}
+@media (prefers-reduced-motion:reduce){
+  .hero-cta{transition:none}
+}
