@@ -291,3 +291,61 @@
 @media(prefers-reduced-motion:reduce){
   .menu-toggle,.menu-toggle span{transition:none}
 }
+
+
+/* Touch feedback: mobile devices have no persistent hover, so mirror the neon treatment while pressed. */
+@media (hover:none), (pointer:coarse){
+  .contact,.hero-cta,.cards article,.process-step,.topbar nav a{
+    -webkit-tap-highlight-color:transparent;
+    touch-action:manipulation;
+  }
+  .contact:active,.hero-cta:active{
+    color:#fff;
+    border-color:rgba(211,154,255,.95);
+    background:linear-gradient(110deg,#b45cff,#713cff);
+    box-shadow:0 0 0 1px rgba(177,106,255,.18),
+               0 0 22px rgba(142,76,255,.38),
+               0 8px 24px rgba(99,49,237,.3);
+    transform:translateY(-1px) scale(1.02);
+  }
+  .cards article:active{
+    transform:translateY(-3px) scale(1.015);
+  }
+  .cards article:nth-child(1):active{
+    border-color:rgba(74,207,255,.78);
+    box-shadow:0 0 0 1px rgba(74,207,255,.16),0 0 20px rgba(74,207,255,.2),0 9px 22px rgba(0,0,0,.2);
+  }
+  .cards article:nth-child(2):active{
+    border-color:rgba(177,106,255,.78);
+    box-shadow:0 0 0 1px rgba(177,106,255,.16),0 0 20px rgba(177,106,255,.2),0 9px 22px rgba(0,0,0,.2);
+  }
+  .cards article:nth-child(3):active{
+    border-color:rgba(86,139,255,.78);
+    box-shadow:0 0 0 1px rgba(86,139,255,.16),0 0 20px rgba(86,139,255,.2),0 9px 22px rgba(0,0,0,.2);
+  }
+  .cards article:nth-child(4):active{
+    border-color:rgba(214,107,255,.78);
+    box-shadow:0 0 0 1px rgba(214,107,255,.16),0 0 20px rgba(214,107,255,.2),0 9px 22px rgba(0,0,0,.2);
+  }
+  .process-step:active{
+    transform:translateY(-3px) scale(1.015);
+    background:rgba(177,106,255,.07);
+    box-shadow:0 0 0 1px rgba(177,106,255,.15),0 0 20px rgba(177,106,255,.18);
+  }
+  .process-step:nth-child(3):active{
+    background:rgba(86,139,255,.07);
+    box-shadow:0 0 0 1px rgba(86,139,255,.15),0 0 20px rgba(86,139,255,.18);
+  }
+  .process-step:active svg{
+    filter:drop-shadow(0 0 6px rgba(177,106,255,.55));
+  }
+  .topbar nav a:active{
+    color:#fff;
+    background:rgba(177,106,255,.16);
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .contact:active,.hero-cta:active,.cards article:active,.process-step:active{
+    transform:none;
+  }
+}
