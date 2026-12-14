@@ -129,3 +129,36 @@
 /* LinkedIn footer icon: match Ponop's signature purple brand mark. */
 .footer-linkedin{color:#b66aff}
 .footer-linkedin:hover{color:#d39aff;filter:drop-shadow(0 0 7px rgba(182,106,255,.55))}
+
+
+/* Header contact CTA: match the filled hero CTA on hover, with a restrained neon lift. */
+.contact{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  transition:background .25s ease,color .25s ease,border-color .25s ease,
+             box-shadow .25s ease,transform .25s cubic-bezier(.2,.75,.25,1);
+  transform:translateY(0) scale(1);
+}
+@media (hover:hover) and (pointer:fine){
+  .contact:hover{
+    color:#fff;
+    border-color:rgba(177,106,255,.95);
+    background:linear-gradient(110deg,#a34cff,#6231ed);
+    box-shadow:0 0 0 1px rgba(177,106,255,.18),
+               0 0 22px rgba(142,76,255,.38),
+               0 8px 26px rgba(99,49,237,.28);
+    transform:translateY(-2px) scale(1.025);
+  }
+}
+.contact:focus-visible{
+  outline:2px solid #b66aff;
+  outline-offset:4px;
+  color:#fff;
+  border-color:#b66aff;
+  box-shadow:0 0 18px rgba(182,106,255,.35);
+}
+@media (prefers-reduced-motion:reduce){
+  .contact{transition:none}
+}
