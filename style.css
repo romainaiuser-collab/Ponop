@@ -86,3 +86,41 @@
 @media (prefers-reduced-motion:reduce){
   .cards article{transition:none}
 }
+
+
+/* Matching subtle neon hover treatment for the three-step method panel. */
+@media (hover:hover) and (pointer:fine){
+  .process-step{
+    position:relative;
+    border-radius:16px;
+    transition:transform .28s cubic-bezier(.2,.75,.25,1),
+               background .28s ease,
+               box-shadow .28s ease;
+    will-change:transform;
+  }
+  .process-step:nth-child(1):hover,
+  .process-step:nth-of-type(1):hover{
+    transform:translateY(-4px) scale(1.025);
+    background:rgba(177,106,255,.055);
+    box-shadow:0 0 0 1px rgba(177,106,255,.13),0 0 20px rgba(177,106,255,.18);
+  }
+  .process-step:nth-child(2):hover,
+  .process-step:nth-of-type(2):hover{
+    transform:translateY(-4px) scale(1.025);
+    background:rgba(177,106,255,.055);
+    box-shadow:0 0 0 1px rgba(177,106,255,.13),0 0 20px rgba(177,106,255,.18);
+  }
+  .process-step:nth-child(3):hover,
+  .process-step:nth-of-type(3):hover{
+    transform:translateY(-4px) scale(1.025);
+    background:rgba(86,139,255,.055);
+    box-shadow:0 0 0 1px rgba(86,139,255,.13),0 0 20px rgba(86,139,255,.18);
+  }
+  .process-step:hover svg{
+    filter:drop-shadow(0 0 6px rgba(177,106,255,.55));
+    transition:filter .28s ease;
+  }
+}
+@media (prefers-reduced-motion:reduce){
+  .process-step{transition:none}
+}
