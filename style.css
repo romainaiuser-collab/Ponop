@@ -30,3 +30,8 @@
 /* Explicitly keep the header free of decorative/generated chevrons. */
 .topbar::before,.topbar::after,.topbar .brand::before,.topbar .brand::after,.topbar nav::before,.topbar nav::after{content:none!important;display:none!important}
 .topbar nav a{display:inline-block;font-size:14px;line-height:1.4}
+
+
+/* Improve readability of the main method CTA. */
+.method .hero-cta{font-size:15px;padding:15px 30px}
+@media(max-width:760px){.method .hero-cta{font-size:14px;padding:14px 26px}}
