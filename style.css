@@ -124,3 +124,8 @@
 @media (prefers-reduced-motion:reduce){
   .process-step{transition:none}
 }
+
+
+/* LinkedIn footer icon: match Ponop's signature purple brand mark. */
+.footer-linkedin{color:#b66aff}
+.footer-linkedin:hover{color:#d39aff;filter:drop-shadow(0 0 7px rgba(182,106,255,.55))}
