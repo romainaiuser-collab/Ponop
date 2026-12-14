@@ -40,3 +40,49 @@
 /* Privacy page footer: center the copyright notice. */
 .site-footer .footer-inner{justify-content:center;text-align:center}
 .site-footer .footer-copy{width:100%;margin:0;text-align:center;color:#aaa6ba;font-size:13px}
+
+
+/* Subtle neon hover treatment for the four use-case tiles. */
+@media (hover:hover) and (pointer:fine){
+  .cards article{
+    position:relative;
+    isolation:isolate;
+    transform:translateY(0) scale(1);
+    transition:transform .28s cubic-bezier(.2,.75,.25,1),
+               border-color .28s ease,
+               box-shadow .28s ease,
+               background .28s ease;
+    will-change:transform;
+  }
+  .cards article:nth-child(1):hover{
+    transform:translateY(-5px) scale(1.025);
+    border-color:rgba(74,207,255,.78);
+    box-shadow:0 0 0 1px rgba(74,207,255,.16),
+               0 0 22px rgba(74,207,255,.22),
+               0 12px 30px rgba(0,0,0,.24);
+  }
+  .cards article:nth-child(2):hover{
+    transform:translateY(-5px) scale(1.025);
+    border-color:rgba(177,106,255,.78);
+    box-shadow:0 0 0 1px rgba(177,106,255,.16),
+               0 0 22px rgba(177,106,255,.22),
+               0 12px 30px rgba(0,0,0,.24);
+  }
+  .cards article:nth-child(3):hover{
+    transform:translateY(-5px) scale(1.025);
+    border-color:rgba(86,139,255,.78);
+    box-shadow:0 0 0 1px rgba(86,139,255,.16),
+               0 0 22px rgba(86,139,255,.22),
+               0 12px 30px rgba(0,0,0,.24);
+  }
+  .cards article:nth-child(4):hover{
+    transform:translateY(-5px) scale(1.025);
+    border-color:rgba(214,107,255,.78);
+    box-shadow:0 0 0 1px rgba(214,107,255,.16),
+               0 0 22px rgba(214,107,255,.22),
+               0 12px 30px rgba(0,0,0,.24);
+  }
+}
+@media (prefers-reduced-motion:reduce){
+  .cards article{transition:none}
+}
