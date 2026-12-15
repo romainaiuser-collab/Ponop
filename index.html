@@ -20,5 +20,71 @@
 <section class="method wrap" id="methode"><h2>Une approche pragmatique.<br><em>Des résultats mesurables.</em></h2><p>Nous partons de vos opérations, de vos équipes et de vos outils existants pour construire des automatisations utiles, fiables et adaptées à votre organisation.</p><div class="process" id="solutions">
 <div class="process-step"><span class="step-icon"><svg viewBox="0 0 48 48"><circle cx="21" cy="21" r="11"/><path d="m29 29 10 10M21 15v12M15 21h12"/></svg></span><b>Identifier</b><small>vos opportunités</small></div><i>→</i>
 <div class="process-step"><span class="step-icon"><svg viewBox="0 0 48 48"><rect x="7" y="9" width="12" height="12" rx="3"/><rect x="29" y="27" width="12" height="12" rx="3"/><path d="M19 15h7a5 5 0 0 1 5 5v7M29 33h-7a5 5 0 0 1-5-5v-7"/></svg></span><b>Automatiser</b><small>vos processus</small></div><i>→</i>
-<div class="process-step"><span class="step-icon"><svg viewBox="0 0 48 48"><path d="M7 38V10M7 38h34m-28-8 9-9 7 5 12-14M32 12h9v9"/></svg></span><b>Gagner en efficacité</b><small>et en performance</small></div></div><a href="mailto:hello@ponop.io" class="hero-cta">Parlons de votre projet ↗</a></section></main>
-<footer class="ponop-footer"><div class="footer-inner"><small class="footer-copyright">© 2026 Ponop. All rights reserved.</small><div class="footer-links"><a class="footer-linkedin" href="https://www.linkedin.com/company/ponop" target="_blank" rel="noopener noreferrer" aria-label="Ponop on LinkedIn"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M5.2 3.5a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2ZM3.4 9h3.6v11.5H3.4V9Zm5.8 0h3.4v1.6h.1c.5-.9 1.7-1.9 3.5-1.9 3.7 0 4.4 2.4 4.4 5.4v6.4H17v-5.7c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3v5.8H9.2V9Z"/></svg></a><a class="footer-privacy" href="/privacy.html">Privacy Policy</a></div></div></footer><script src="/script.js"></script></body></html>
+<div class="process-step"><span class="step-icon"><svg viewBox="0 0 48 48"><path d="M7 38V10M7 38h34m-28-8 9-9 7 5 12-14M32 12h9v9"/></svg></span><b>Gagner en efficacité</b><small>et en performance</small></div></div><button type="button" class="hero-cta project-cta" data-open-project-modal>Parlons de votre projet <span aria-hidden="true">↗</span></button></section></main>
+<footer class="ponop-footer"><div class="footer-inner"><small class="footer-copyright">© 2026 Ponop. All rights reserved.</small><div class="footer-links"><a class="footer-linkedin" href="https://www.linkedin.com/company/ponop" target="_blank" rel="noopener noreferrer" aria-label="Ponop on LinkedIn"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M5.2 3.5a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2ZM3.4 9h3.6v11.5H3.4V9Zm5.8 0h3.4v1.6h.1c.5-.9 1.7-1.9 3.5-1.9 3.7 0 4.4 2.4 4.4 5.4v6.4H17v-5.7c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3v5.8H9.2V9Z"/></svg></a><a class="footer-privacy" href="/privacy.html">Privacy Policy</a></div></div></footer>
+<dialog class="project-modal" id="project-modal" aria-labelledby="project-modal-title">
+  <div class="modal-shell">
+    <div class="modal-top">
+      <a class="modal-brand" href="#top" aria-label="Ponop – accueil"><span class="modal-brand-mark">P</span>onop<span class="modal-brand-dot">.</span></a>
+      <button class="modal-close" type="button" data-close-project-modal aria-label="Fermer le formulaire"><span aria-hidden="true">×</span></button>
+    </div>
+    <div class="modal-intro">
+      <span class="modal-eyebrow">QUALIFICATION INTELLIGENTE</span>
+      <h2 id="project-modal-title">Parlons de votre projet.</h2>
+      <p>Quelques informations pour comprendre votre besoin et identifier les pistes d'automatisation adaptées à votre activité.</p>
+    </div>
+    <div class="modal-progress" aria-label="Progression du formulaire">
+      <div class="modal-progress-track"><span id="project-progress-bar"></span></div>
+      <div class="modal-progress-meta"><span id="project-step-label">Étape 1 sur 3</span><span id="project-step-name">Votre activité</span></div>
+    </div>
+    <form id="project-qualification-form" novalidate>
+      <section class="form-step is-active" data-step="1" aria-labelledby="step-activity-title">
+        <h3 id="step-activity-title">Votre activité</h3>
+        <p class="step-description">Pour situer votre environnement professionnel.</p>
+        <label class="field-label" for="lead-sector">Dans quel secteur exercez-vous ? <span>*</span></label>
+        <select id="lead-sector" name="sector" required>
+          <option value="">Sélectionnez votre secteur</option>
+          <option>Services aux entreprises</option><option>Immobilier</option><option>Commerce / E-commerce</option><option>Artisanat / BTP</option><option>Recrutement / RH</option><option>Conseil / Professions libérales</option><option>Autre</option>
+        </select>
+        <div class="modal-step-actions"><span class="required-note">* Champ obligatoire</span><button class="modal-next" type="button" data-next>Continuer <span aria-hidden="true">→</span></button></div>
+      </section>
+      <section class="form-step" data-step="2" aria-labelledby="step-need-title" hidden>
+        <h3 id="step-need-title">Votre besoin</h3>
+        <p class="step-description">Décrivons les tâches qui pourraient vous faire gagner du temps.</p>
+        <fieldset class="choice-fieldset">
+          <legend class="field-label">Quelle tâche aimeriez-vous automatiser ? <span>*</span></legend>
+          <div class="task-options">
+            <label class="task-option"><input type="checkbox" name="tasks" value="Traitement des emails et demandes entrantes"><span>Emails et demandes entrantes</span></label>
+            <label class="task-option"><input type="checkbox" name="tasks" value="Relances et suivi des prospects"><span>Relances et suivi des prospects</span></label>
+            <label class="task-option"><input type="checkbox" name="tasks" value="Saisie et transfert de données entre outils"><span>Saisie et transfert de données</span></label>
+            <label class="task-option"><input type="checkbox" name="tasks" value="Gestion administrative et documents"><span>Gestion administrative et documents</span></label>
+            <label class="task-option"><input type="checkbox" name="tasks" value="Reporting et tableaux de bord"><span>Reporting et tableaux de bord</span></label>
+            <label class="task-option"><input type="checkbox" name="tasks" value="Service client et support"><span>Service client et support</span></label>
+            <label class="task-option"><input type="checkbox" name="tasks" value="Autre besoin"><span>Autre besoin</span></label>
+          </div>
+        </fieldset>
+        <label class="field-label" for="lead-process">Pouvez-vous nous décrire ce qui se passe aujourd'hui ? <span>*</span></label>
+        <textarea id="lead-process" name="process_description" rows="3" required placeholder="Ex. Nous recevons des demandes par email. Nous devons les lire, récupérer les informations utiles puis les reporter dans notre CRM…"></textarea>
+        <div class="form-grid">
+          <div><label class="field-label" for="lead-volume">Quel est le volume concerné ?</label><select id="lead-volume" name="volume"><option value="">Sélectionnez un volume</option><option>Quelques demandes par jour</option><option>Quelques dizaines par semaine</option><option>Plusieurs dizaines par jour</option><option>Plusieurs centaines par mois</option><option>Je ne sais pas</option></select></div>
+          <div><label class="field-label" for="lead-tools">Quels outils utilisez-vous ?</label><input id="lead-tools" name="tools" type="text" placeholder="Gmail, Outlook, Excel, CRM…"></div>
+        </div>
+        <label class="field-label" for="lead-benefit">Quel serait le principal bénéfice attendu ?</label>
+        <select id="lead-benefit" name="benefit"><option value="">Sélectionnez un bénéfice</option><option>Gagner du temps</option><option>Réduire les erreurs</option><option>Traiter davantage de demandes</option><option>Améliorer le suivi commercial</option><option>Réduire les coûts opérationnels</option><option>Autre</option></select>
+        <div class="modal-step-actions"><button class="modal-back" type="button" data-back>← Retour</button><button class="modal-next" type="button" data-next>Continuer <span aria-hidden="true">→</span></button></div>
+      </section>
+      <section class="form-step" data-step="3" aria-labelledby="step-contact-title" hidden>
+        <h3 id="step-contact-title">Vos coordonnées</h3>
+        <p class="step-description">Pour que nous puissions revenir vers vous avec une première analyse.</p>
+        <label class="field-label" for="lead-email">Votre adresse email <span>*</span></label>
+        <input id="lead-email" name="email" type="email" autocomplete="email" required placeholder="vous@entreprise.fr">
+        <label class="field-label" for="lead-phone">Votre téléphone <small>(facultatif)</small></label>
+        <input id="lead-phone" name="phone" type="tel" autocomplete="tel" placeholder="+33 6 00 00 00 00">
+        <p class="privacy-note">Vos informations sont utilisées uniquement pour étudier votre demande et vous recontacter à ce sujet. Consultez notre <a href="/privacy.html" target="_blank" rel="noopener noreferrer">politique de confidentialité</a>.</p>
+        <div class="modal-step-actions"><button class="modal-back" type="button" data-back>← Retour</button><button class="modal-submit" type="submit">Envoyer ma demande <span aria-hidden="true">↗</span></button></div>
+      </section>
+      <div class="form-feedback" id="project-form-feedback" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</dialog>
+<script src="/script.js"></script></body></html>
