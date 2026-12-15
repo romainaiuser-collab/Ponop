@@ -135,7 +135,6 @@ export async function onRequestPost({ request, env }) {
       method: "POST",
       headers: {
         "apikey": supabaseSecretKey,
-        "Authorization": `Bearer ${supabaseSecretKey}`,
         "Content-Type": "application/json",
         "Prefer": "return=minimal"
       },
