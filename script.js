@@ -34,3 +34,39 @@ document.querySelectorAll('a[href^="#"]').forEach(link=>link.addEventListener('c
     if (window.innerWidth > 760) closeMenu();
   });
 })();
+
+
+
+/* Load the hero film only after an explicit user action; retain the poster until then. */
+(() => {
+  const frame = document.getElementById('ponop-video');
+  const playButton = frame?.querySelector('.video-play-button');
+  if (!frame || !playButton) return;
+
+  playButton.addEventListener('click', () => {
+    if (frame.querySelector('video')) return;
+
+    const video = document.createElement('video');
+    video.className = 'before-after-video';
+    video.controls = true;
+    video.autoplay = true;
+    video.playsInline = true;
+    video.preload = 'metadata';
+    video.setAttribute('aria-label', 'Film de présentation Ponop');
+    video.setAttribute('poster', '/hero-before-after.png');
+
+    const source = document.createElement('source');
+    source.src = '/images/Ponop_spot_V1_1080p.mp4';
+    source.type = 'video/mp4';
+    video.appendChild(source);
+
+    frame.replaceChildren(video);
+    const playback = video.play();
+    if (playback && typeof playback.catch === 'function') {
+      playback.catch(() => {
+        /* Native controls remain available if the browser blocks autoplay. */
+        video.controls = true;
+      });
+    }
+  });
+})();
