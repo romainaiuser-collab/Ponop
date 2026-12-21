@@ -436,3 +436,29 @@
 .cards article{position:relative;padding-top:40px}
 .cards .early-access-label{position:absolute;top:8px;left:50%;right:auto;transform:translateX(-50%);max-width:calc(100% - 18px);padding:3px 8px;border:1px solid #b16aff55;border-radius:999px;background:#251b38;color:#d4b4ff;font-size:10px;font-weight:600;line-height:1.3;white-space:nowrap;pointer-events:none}
 @media(max-width:760px){.cards article{padding-top:36px}.cards .early-access-label{top:7px;padding:3px 5px;font-size:9px;max-width:calc(100% - 12px)}}
+
+/* Transformation journey: from operational friction to measurable outcomes. */
+.transformation{display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr) 28px minmax(0,1fr);align-items:stretch;gap:10px;margin:38px 0 34px;text-align:left}
+.transform-panel{min-width:0;display:flex;flex-direction:column;gap:18px;padding:24px 20px;border:1px solid var(--panel-border);border-radius:20px;background:var(--panel-bg);box-shadow:0 10px 28px #0003;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.transform-before{--panel-border:#654254;--panel-accent:#e2a2b3;--panel-bg:linear-gradient(145deg,#241824,#15121e)}
+.transform-engine{--panel-border:#9256ec;--panel-accent:#d1a7ff;--panel-bg:radial-gradient(ellipse at 50% 40%,#50248b66,transparent 70%),linear-gradient(145deg,#24163c,#151126);text-align:center;box-shadow:0 0 28px #8b43ff29}
+.transform-after{--panel-border:#3c618e;--panel-accent:#83c4ff;--panel-bg:linear-gradient(145deg,#14283c,#111a2b)}
+.transform-kicker{display:block;color:var(--panel-accent);font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;line-height:1.5}
+.transform-panel h3{margin:0;color:#fff;font-size:clamp(17px,1.8vw,22px);line-height:1.25;letter-spacing:-.4px}
+.transform-panel ul{list-style:none;padding:0;margin:0;display:grid;gap:17px}
+.transform-panel li{display:flex;align-items:center;gap:11px;color:#ddd8e9;font-size:14px;line-height:1.5}
+.transform-panel li svg{flex:0 0 23px;width:23px;height:23px;fill:none;stroke:var(--panel-accent);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 5px var(--panel-accent))}
+.transform-arrow{align-self:center;display:flex;justify-content:center;color:#a77aff}
+.transform-arrow svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 6px #9b5cff)}
+.transform-visual{position:relative;width:100%;max-width:280px;margin:auto}
+.transform-visual svg{display:block;width:100%;height:auto;overflow:visible}
+.transform-visual img{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:15%;height:auto;filter:drop-shadow(0 0 8px #b16aff)}
+.flow-base,.flow-pulse{fill:none;stroke:#9b5cff;stroke-width:1.4;stroke-linecap:round}
+.flow-base{opacity:.55}.flow-pulse{stroke:#d9b8ff;stroke-width:2;stroke-dasharray:8 85;animation:ponopFlow 3s linear infinite;filter:drop-shadow(0 0 4px #b16aff)}
+.flow-input{fill:#302047;stroke:#a67ae4}.flow-output{fill:#172e49;stroke:#65b5ff}.flow-core{fill:#26153f;stroke:#b77aff;stroke-width:1.5;filter:drop-shadow(0 0 7px #9b5cff)}
+@keyframes ponopFlow{to{stroke-dashoffset:-93}}
+.method .transform-engine p{margin:0;color:#d8c5f5;font-size:14px;line-height:1.55;padding:0}
+@media(hover:hover) and (pointer:fine){.transform-panel:hover{transform:translateY(-4px);border-color:var(--panel-accent);box-shadow:0 0 22px color-mix(in srgb,var(--panel-accent) 24%,transparent),0 12px 28px #0004}}
+@media(hover:none),(pointer:coarse){.transform-panel:active{border-color:var(--panel-accent);box-shadow:0 0 18px color-mix(in srgb,var(--panel-accent) 24%,transparent)}}
+@media(max-width:900px){.transformation{grid-template-columns:minmax(0,1fr);gap:10px;max-width:520px;margin:28px auto}.transform-panel{padding:22px;gap:15px}.transform-arrow svg{transform:rotate(90deg)}.transform-panel h3{font-size:20px}.transform-panel ul{gap:13px}.transform-visual{max-width:250px}}
+@media(prefers-reduced-motion:reduce){.flow-pulse{animation:none}.transform-panel{transition:none}.transform-panel:hover{transform:none}}
