@@ -424,3 +424,10 @@
   .play-pulse,.play-pulse::after{animation:none}
   .video-play-button{transition:none}
 }
+
+/* Additional use cases: matching icon and interaction colors. */
+.cards article:nth-child(5){--tile-rgb:54,220,196}.cards article:nth-child(6){--tile-rgb:161,138,255}.cards article:nth-child(7){--tile-rgb:240,120,216}.cards article:nth-child(8){--tile-rgb:84,169,255}
+.cards article:nth-child(n+5) .ico{color:rgb(var(--tile-rgb))}
+@media(hover:hover) and (pointer:fine){.cards article:nth-child(n+5):hover{transform:translateY(-5px) scale(1.025);border-color:rgba(var(--tile-rgb),.78);box-shadow:0 0 0 1px rgba(var(--tile-rgb),.16),0 0 22px rgba(var(--tile-rgb),.22),0 12px 30px rgba(0,0,0,.24)}}
+@media(hover:none),(pointer:coarse){.cards article:nth-child(n+5):active{border-color:rgba(var(--tile-rgb),.78);box-shadow:0 0 0 1px rgba(var(--tile-rgb),.16),0 0 20px rgba(var(--tile-rgb),.2),0 9px 22px rgba(0,0,0,.2)}}
+@media(prefers-reduced-motion:reduce){.cards article:hover,.cards article:active{transform:none;transition:none}}
