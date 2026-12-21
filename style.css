@@ -434,5 +434,5 @@
 
 /* Early access labels: reserve equal space across all tiles to preserve alignment. */
 .cards article{position:relative;padding-top:40px}
-.cards .early-access-label{position:absolute;top:8px;right:9px;max-width:calc(100% - 18px);padding:3px 8px;border:1px solid #b16aff55;border-radius:999px;background:#251b38;color:#d4b4ff;font-size:10px;font-weight:600;line-height:1.3;white-space:nowrap;pointer-events:none}
-@media(max-width:760px){.cards article{padding-top:36px}.cards .early-access-label{top:7px;right:6px;padding:3px 5px;font-size:9px;max-width:calc(100% - 12px)}}
+.cards .early-access-label{position:absolute;top:8px;left:50%;right:auto;transform:translateX(-50%);max-width:calc(100% - 18px);padding:3px 8px;border:1px solid #b16aff55;border-radius:999px;background:#251b38;color:#d4b4ff;font-size:10px;font-weight:600;line-height:1.3;white-space:nowrap;pointer-events:none}
+@media(max-width:760px){.cards article{padding-top:36px}.cards .early-access-label{top:7px;padding:3px 5px;font-size:9px;max-width:calc(100% - 12px)}}
